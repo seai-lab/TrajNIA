@@ -2,7 +2,7 @@
 
 Official repository of **TrajNIA: Neural Implicit Attention with Kinematic and Geometric Priors for Continuous Trajectory Imputation**.
 
-> **Status:** the paper is currently under review at *IEEE Transactions on Knowledge and Data Engineering (TKDE)*. The code, data processing scripts, and trained models will be released in this repository after the review process.
+> **Status:** the paper is currently under review. The code, data processing scripts, and trained models will be released in this repository after the review process.
 
 ## Overview
 
